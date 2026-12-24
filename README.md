@@ -6,7 +6,7 @@
 
 [Gw adalah developer Yang mengembangkan beberapa project]
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00FF88&center=true&vCenter=true&width=500&lines=[TEXT+1];[TEXT+2];[TEXT+3]" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00FF88&center=true&vCenter=true&width=500&lines=[https://api.nexrayy.web.id];[https://wapify.projectaldev.biz.id]" />
 
 </div>
 
@@ -39,5 +39,5 @@
 - Email: nexraydev@gmail.com
 
 <div align="center">
-  <i>"[QUOTE LU]"</i>
+  <i>"[hal besar dulu adalah hal yang kecil, walaupun pengguna web mu sedikit, lama lama menjadi besar]"</i>
 </div>
