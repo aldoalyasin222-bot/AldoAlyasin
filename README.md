@@ -2,7 +2,7 @@
 
 # Halo, gue [AldoAlyasin] 👋
 
-### [developer]
+### [Developer gabut]
 
 [Gw adalah developer Yang mengembangkan beberapa project]
 
@@ -39,5 +39,5 @@
 - Email: nexraydev@gmail.com
 
 <div align="center">
-  <i>"[hal besar dulu adalah hal yang kecil, walaupun pengguna web mu sedikit, lama lama menjadi besar]"</i>
+  <i>"[ingat hal project besar berawal dari project kecil, project mu sekarang masih kecil, bukan berarti kedepan nya tetap kecil]"</i>
 </div>
